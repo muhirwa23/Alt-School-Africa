@@ -71,5 +71,3 @@ Access the Interactive API Documentation (Swagger UI) at:
 - `uvicorn`
 - `python-multipart`
 
----
-**Developed with ❤️ for AltSchool Africa**
