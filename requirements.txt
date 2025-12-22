@@ -1,0 +1,3 @@
+fastapi # for  building the syc api
+uvicorn # for running  the api 
+python-multipart #  for uploding the  data
