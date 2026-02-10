@@ -1,6 +1,8 @@
 # Course Enrollment Platform
 
 A secure, database-backed RESTful API built with **FastAPI** for managing course enrollments. Implements JWT authentication, role-based access control (RBAC), and comprehensive business rules.
+<img width="1821" height="822" alt="image" src="https://github.com/user-attachments/assets/fd439165-a48f-4c32-9721-7f9fdd787b85" />
+
 
 ## Tech Stack
 
